@@ -32,9 +32,9 @@ class Akki:
 
     interests = [
         "Anime",
-        "Tokyo Ghoul",
+        "FootBall",
         "Coding",
-        "Gaming"
+        "Making Projects"
     ]
 
     goal = "Become an AI Engineer"
@@ -46,7 +46,7 @@ class Akki:
 
 ✔ Building AI Projects
 
-✔ Anime Lover ❤️
+
 
 ---
 
